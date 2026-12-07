@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2b101a">
+    <meta name="description" content="The wedding invitation of Syed and Meenaz — 02 January 2027.">
+    <title>Syed Weds Meenaz | 02 January 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+    <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+
+    <div class="welcome-screen" id="welcomeScreen" role="dialog" aria-modal="true" aria-label="Wedding invitation welcome screen">
+        <video class="intro-video" id="introVideo" autoplay muted playsinline preload="auto" aria-hidden="true">
+            <source src="Cloud_transition_revealing_weddi…_d4902e26.mp4" type="video/mp4">
+        </video>
+        <div class="intro-video-shade" aria-hidden="true"></div>
+        <div class="welcome-pattern" aria-hidden="true"></div>
+        <div class="welcome-clouds" id="welcomeClouds" aria-hidden="true">
+            <span class="cloud cloud-one"></span>
+            <span class="cloud cloud-two"></span>
+            <span class="cloud cloud-three"></span>
+            <span class="cloud cloud-four"></span>
+        </div>
+        <div class="rose-petals" id="rosePetals" aria-hidden="true">
+            <span class="rose-petal petal-01"></span><span class="rose-petal petal-02"></span>
+            <span class="rose-petal petal-03"></span><span class="rose-petal petal-04"></span>
+            <span class="rose-petal petal-05"></span><span class="rose-petal petal-06"></span>
+            <span class="rose-petal petal-07"></span><span class="rose-petal petal-08"></span>
+            <span class="rose-petal petal-09"></span><span class="rose-petal petal-10"></span>
+            <span class="rose-petal petal-11"></span><span class="rose-petal petal-12"></span>
+            <span class="rose-petal petal-13"></span><span class="rose-petal petal-14"></span>
+            <span class="rose-petal petal-15"></span><span class="rose-petal petal-16"></span>
+            <span class="rose-petal petal-17"></span><span class="rose-petal petal-18"></span>
+            <span class="rose-petal petal-19"></span><span class="rose-petal petal-20"></span>
+            <span class="rose-petal petal-21"></span><span class="rose-petal petal-22"></span>
+            <span class="rose-petal petal-23"></span><span class="rose-petal petal-24"></span>
+        </div>
+        <div class="welcome-inner" id="welcomeContent">
+            <p class="eyebrow">With the blessings of our families</p>
+            <h1>Syed <span>Weds</span> Meenaz</h1>
+            <p class="welcome-date">Nikkah - 03/01/2027</p>
+            <button class="button button-gold" id="enterButton" type="button" disabled>
+                <span>Open Invitation</span>
+                <span aria-hidden="true">↗</span>
+            </button>
+        </div>
+        <p class="video-status" id="videoStatus">Preparing your invitation</p>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+        <a class="brand" href="#top" aria-label="Syed and Meenaz home">
+            <span class="brand-mark">S<span>✦</span>M</span>
+            <span class="brand-label">Syed <i>&amp;</i> Meenaz</span>
+        </a>
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNav">
+            <span></span><span></span>
+            <span class="sr-only">Toggle navigation</span>
+        </button>
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+            <a href="#story">Our story</a>
+            <a href="#rituals">Rituals</a>
+            <a href="#details">Details</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero section-shell">
+            <div class="hero-copy reveal">
+                <p class="hero-bismillah">BISMILLAHIR RAHMANIR RAHEEM</p>
+                <p class="hero-blessing">With the blessings of Allah and our beloved families</p>
+                <h2 class="display-title">A Blessed<br><em>Beginning</em></h2>
+                <p class="hero-intro">With grateful hearts, we invite you to join us as Syed and Meenaz unite in Nikkah and begin a beautiful new chapter together.</p>
+                <div class="hero-date">
+                    <span class="date-line"></span>
+                    <div>
+                        <span class="date-reveal">
+                            <span class="date-crescent" aria-hidden="true">☾</span>
+                            <span class="date-spark date-spark-one" aria-hidden="true">✦</span>
+                            <span class="date-spark date-spark-two" aria-hidden="true">✧</span>
+                            <strong>Sunday, 03 January 2027</strong>
+                        </span>
+                        <small>Save the Date</small>
+                    </div>
+                    <span class="date-line"></span>
+                </div>
+                <p class="hero-note">Your presence, love and duas will make our special day even more meaningful.</p>
+            </div>
+            <div class="hero-visual reveal reveal-delay" id="heroVisual">
+                <div class="arch-glow"></div>
+                <div class="arch-frame">
+                    <div class="arch-top"></div>
+                    <img src="syed_weds_meenaz_animated.gif" alt="Animated illustration of Syed and Meenaz surrounded by burgundy flowers">
+                    <div class="arch-shine"></div>
+                    <span class="image-bloom image-bloom-one" aria-hidden="true"></span>
+                    <span class="image-bloom image-bloom-two" aria-hidden="true"></span>
+                </div>
+                <span class="visual-caption">Our Nikah day</span>
+                <span class="visual-star visual-star-one">✦</span>
+                <span class="visual-star visual-star-two">✧</span>
+            </div>
+            <div class="scroll-cue" aria-hidden="true"><span></span>Scroll to discover</div>
+        </section>
+
+        <section class="date-banner">
+            <div class="ornament ornament-left" aria-hidden="true">❧</div>
+            <div class="date-banner-inner">
+                <span class="arabic-line" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا</span>
+                <p>“And among His signs is that He created for you spouses from among yourselves.”</p>
+                <span class="verse-ref">— Qur’an 30:21</span>
+            </div>
+            <div class="ornament ornament-right" aria-hidden="true">❧</div>
+        </section>
+
+        <section class="story section-shell" id="story">
+            <div class="story-grid">
+                <div class="story-copy reveal">
+                    <p class="eyebrow">Our story</p>
+                    <h2 class="section-title">A Journey Written<br><em>by Allah</em></h2><br>
+                    <p class="story-lead"><strong>Two families. Two hearts. One beautiful beginning.</strong></p>
+                    <h3><span class="story-chapter">01 <span aria-hidden="true">—</span></span> A Beautiful Journey Begins</h3>
+                    <p class="body-copy">Every meeting has its purpose, and every beautiful beginning is a blessing. With the duas of our families and the grace of Allah, our paths have come together. Now, we look forward to beginning a new chapter built on love, faith, understanding and togetherness.</p>
+                    <p class="signature">With love,<br><strong>Syed &amp; Meenaz</strong></p>
+                </div>
+                <div class="story-countdown countdown-section reveal reveal-delay">
+                    <div class="countdown-shell">
+                        <div class="section-heading centered">
+                            <p class="eyebrow">Counting every moment</p>
+                            <h2 class="section-title">The day our duas <em>come true</em></h2>
+                        </div>
+                        <div class="countdown" id="countdown" aria-label="Countdown to the wedding">
+                            <div class="countdown-item"><strong data-unit="days">000</strong><span>Days</span></div>
+                            <div class="countdown-divider">:</div>
+                            <div class="countdown-item"><strong data-unit="hours">00</strong><span>Hours</span></div>
+                            <div class="countdown-divider">:</div>
+                            <div class="countdown-item"><strong data-unit="minutes">00</strong><span>Minutes</span></div>
+                            <div class="countdown-divider">:</div>
+                            <div class="countdown-item"><strong data-unit="seconds">00</strong><span>Seconds</span></div>
+                        </div>
+                        <p class="countdown-note">Until our first day as husband and wife</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="rituals" id="rituals">
+            <span class="ritual-moon ritual-moon-one" aria-hidden="true">☾</span>
+            <span class="ritual-moon ritual-moon-two" aria-hidden="true">☾</span>
+            <span class="ritual-moon ritual-moon-three" aria-hidden="true">☾</span>
+            <span class="ritual-moon ritual-moon-four" aria-hidden="true">☾</span>
+            <span class="ritual-spark ritual-spark-one" aria-hidden="true">✦</span>
+            <span class="ritual-spark ritual-spark-two" aria-hidden="true">✧</span>
+            <div class="rituals-inner section-shell">
+                <div class="section-heading centered reveal">
+                <p class="eyebrow">The celebration</p>
+                <h2 class="section-title">A day of <em>blessings</em></h2>
+                <p class="heading-copy">Every ritual has a story. Every gathering has a little more love.</p>
+                </div>
+                <div class="ritual-grid">
+                    <article class="ritual-card ritual-card-shukrana reveal">
+                        <div class="ritual-image-wrap">
+                            <img class="ritual-image" src="shukrana.png" alt="Shukrana ritual illustration">
+                        </div>
+                        <span class="ritual-number">01</span>
+                        <h3>Shukrana</h3>
+                        <p>Gratitude or thanksgiving to God and the families.</p>
+                        <span class="ritual-time">Saturday · 02 January 2027 - 8PM Onwards</span>
+                    </article>
+                    <article class="ritual-card ritual-card-nikah reveal reveal-delay">
+                        <div class="ritual-image-wrap">
+                            <img class="ritual-image" src="nikah.png" alt="Nikah ritual illustration">
+                        </div>
+                        <span class="ritual-number">02</span>
+                        <h3>Nikah</h3>
+                        <p>The sacred moment we make our promise, surrounded by dua and loved ones.</p>
+                        <span class="ritual-time">Sunday · 03 January 2027 - 11AM Onwards</span>
+                    </article>
+                    <article class="ritual-card ritual-card-walima reveal reveal-delay-more">
+                        <div class="ritual-image-wrap">
+                            <img class="ritual-image" src="Walima.png" alt="Walima ritual illustration">
+                        </div>
+                        <span class="ritual-number">03</span>
+                        <h3>Walima</h3>
+                        <p>A day of gratitude, good food, and a room full of happy hearts.</p>
+                        <span class="ritual-time">Monday · 04 January 2027 - 11AM Onwards</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="details section-shell" id="details">
+            <span class="details-moon-float details-moon-float-one" aria-hidden="true">☾</span>
+            <span class="details-moon-float details-moon-float-two" aria-hidden="true">☾</span>
+            <span class="details-moon-float details-moon-float-three" aria-hidden="true">☾</span>
+            <span class="details-moon-spark details-moon-spark-one" aria-hidden="true">✦</span>
+            <span class="details-moon-spark details-moon-spark-two" aria-hidden="true">✧</span>
+            <div class="details-art reveal">
+                <img class="calendar-art" src="mark_your_calendar.png" alt="Decorative wedding calendar artwork with a crescent moon and bride and groom">
+            </div>
+            <div class="details-copy reveal reveal-delay">
+                <p class="eyebrow">The when &amp; where</p>
+                <h2 class="section-title">Come celebrate<br>with <em>us</em></h2>
+                <div class="event-detail">
+                    <span class="detail-icon">◷</span>
+                    <div>
+                        <strong>Balla Convention Hall</strong>
+                        <p>Saturday, 02 January - 8PM onwards<br>Sunday, 03 January - 11AM onwards<br><span class="venue-address"><strong>Address:</strong> Major District Road 64 Near market yard, Gooty Rd, adj. Balla Indian oil petrol pump, Aravinda Nagar, Somaladoddi, Andhra Pradesh 515005</span></p>
+                        <a class="button button-outline map-button" href="https://maps.app.goo.gl/kCbDPRj7us4o7Jy38" target="_blank" rel="noopener noreferrer">Open in Maps <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <div class="event-detail">
+                    <span class="detail-icon">⌖</span>
+                    <div>
+                        <strong>Vidyut Kala Bharathi Kalyana Mandapam</strong>
+                        <p>Monday, 04 January 2027 - 11AM onwards<br><span class="venue-address"><strong>Address:</strong> 515001, Gooty Rd, Chilka Nagar, Bukkaraya Samudram, Next to D-Mart, Andhra Pradesh 515005</span></p>
+                        <a class="button button-outline map-button" href="https://maps.app.goo.gl/fEA6qaeqLpeig8v76" target="_blank" rel="noopener noreferrer">Open in Maps <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="message-section">
+            <div class="message-inner section-shell reveal">
+                <span class="quote-mark">“</span>
+                <blockquote>May Allah bless this union with happiness, strengthen the bond between our families, and fill every tomorrow with peace and joy.</blockquote>
+                <span class="message-rule"></span>
+                <p>A prayer for our new beginning</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-mark">S <span>✦</span> M</div>
+        <p class="footer-date">02 · 01 · 2027  TO  04 · 01 · 2027</p>
+    </footer>
+
+
+    <script src="script.js" defer></script>
+</body>
+</html>
